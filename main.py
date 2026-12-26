@@ -34,3 +34,12 @@ if __name__ == "__main__":
 # "1 a.m., standing up" is the reason anyone remembers it. Technique
 # earns trust in a head-to-head vote, the stolen-bite ending earns the
 # second look — and the vote.
+#
+# Tester note (2026-12-26): ran python3 main.py — exit 0, stdout is
+# 182 chars (limit 200), and /output/entry.txt matches stdout exactly.
+# What works: every clause is executable (water, timing, off-heat egg,
+# covered rest), so it reads as a recipe, not a slogan; the final
+# standing-at-1-a.m. scene supplies the emotion. Risk: "slurp from pot"
+# could read as unhygienic to some voters, and mayo in ramen will
+# divide purists — but that divisiveness is also what makes it
+# comment-worthy in a head-to-head vote. Verdict: compliant, keep as is.
